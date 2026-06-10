@@ -1,10 +1,11 @@
-# Sales_Performance_Dashboard-Excel-
-<img width="1724" height="912" alt="SalesDashboard (2)" src="https://github.com/user-attachments/assets/c6a66274-54f9-4e58-ac96-3c0b16adbabe" />
-
+# Sales_Performance_Dashboard-Excel
 # Project Overview
 Developed a dynamic Excel Sales Dashboard that transforms raw transactional data into actionable business insights.
 The solution was designed to support ongoing monthly reporting, enabling users to refresh the dashboards with new sales data without
 rebuilding reports or visualisations.
+<img width="1724" height="912" alt="SalesDashboard (2)" src="https://github.com/user-attachments/assets/c6a66274-54f9-4e58-ac96-3c0b16adbabe" />
+
+
 
 # Data Preparation & Modeling
 - Cleaned and validated raw sales data
